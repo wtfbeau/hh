@@ -1,0 +1,121 @@
+{
+  "schema_version": "2.0.0",
+  "product": {
+    "slug": null,
+    "name": null,
+    "raw_idea": null,
+    "created_at": null,
+    "last_updated": null
+  },
+  "mode": null,
+  "system_status": "INITIALIZING",
+  "phases": {
+    "p01_product_definition": {
+      "status": "PENDING",
+      "started_at": null,
+      "locked_at": null,
+      "assumptions_made": [],
+      "master_section": "SECTION 1"
+    },
+    "p02_market_snapshot": {
+      "status": "PENDING",
+      "started_at": null,
+      "locked_at": null,
+      "assumptions_made": [],
+      "master_section": "SECTION 2"
+    },
+    "p03_brand_identity": {
+      "status": "PENDING",
+      "started_at": null,
+      "locked_at": null,
+      "assumptions_made": [],
+      "master_section": "SECTION 3"
+    },
+    "p04_product_strategy": {
+      "status": "PENDING",
+      "started_at": null,
+      "locked_at": null,
+      "assumptions_made": [],
+      "master_section": "SECTION 4"
+    },
+    "p05_copy_seo": {
+      "status": "PENDING",
+      "started_at": null,
+      "locked_at": null,
+      "assumptions_made": [],
+      "master_section": "SECTION 5"
+    },
+    "p06_technical_architecture": {
+      "status": "PENDING",
+      "started_at": null,
+      "locked_at": null,
+      "assumptions_made": [],
+      "master_section": "SECTION 6"
+    },
+    "p07_stress_test": {
+      "status": "PENDING",
+      "started_at": null,
+      "locked_at": null,
+      "assumptions_made": [],
+      "master_section": "SECTION 7"
+    },
+    "p08_frontend_build": {
+      "status": "PENDING",
+      "started_at": null,
+      "locked_at": null,
+      "assumptions_made": [],
+      "master_section": "SECTION 8"
+    },
+    "p09_backend_integration": {
+      "status": "PENDING",
+      "started_at": null,
+      "locked_at": null,
+      "assumptions_made": [],
+      "master_section": "SECTION 8"
+    },
+    "p10_qa": {
+      "status": "PENDING",
+      "started_at": null,
+      "locked_at": null,
+      "assumptions_made": [],
+      "master_section": "SECTION 9"
+    },
+    "p11_deployment": {
+      "status": "PENDING",
+      "started_at": null,
+      "locked_at": null,
+      "assumptions_made": [],
+      "master_section": "SECTION 10"
+    }
+  },
+  "approval": {
+    "planning_approved": false,
+    "planning_approved_at": null,
+    "planning_approval_phrase_used": null,
+    "frontend_approved": false,
+    "frontend_approved_at": null,
+    "frontend_approval_phrase_used": null
+  },
+  "build": {
+    "status": "NOT_STARTED",
+    "frontend_build": {
+      "status": "NOT_STARTED",
+      "files_created": []
+    },
+    "backend_integration": {
+      "status": "NOT_STARTED",
+      "files_created": [],
+      "files_modified": [],
+      "integration_points_wired": []
+    },
+    "output_path": "build/"
+  },
+  "guidelines_loaded": {
+    "founder": false,
+    "seo": false,
+    "ux": false,
+    "brand": false,
+    "copy": false,
+    "tech": false
+  }
+}
